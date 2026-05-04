@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TaxiMe</string>
+    <string name="register_title">Join TaxiMe</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone Number (e.g. 088...)</string>
+    <string name="btn_create_account">CREATE ACCOUNT</string>
+
+    <!-- За профила -->
+    <string name="profile_name">Name: %1$s</string>
+    <string name="profile_phone">Phone: %1$s</string>
+    <string name="btn_logout">Logout</string>
+</resources>

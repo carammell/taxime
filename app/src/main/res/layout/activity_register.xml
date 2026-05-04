@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"> <!-- ТОВА ПРАВИ ФОНА ПОД СНИМКАТА ЧЕРЕН -->
+
+    <!-- 1. ФОНОВО ИЗОБРАЖЕНИЕ -->
+    <ImageView
+        android:id="@+id/ivBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg_taxi"
+        android:scaleType="centerCrop"
+        android:alpha="0.6" />
+
+    <!-- 2. СЪДЪРЖАНИЕ ВЪРХУ ФОНА -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Секция за избор на език -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginBottom="20dp">
+
+            <ImageButton
+                android:id="@+id/btnLangBg"
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:src="@drawable/flag_bg"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackground" />
+
+            <ImageButton
+                android:id="@+id/btnLangEn"
+                android:layout_width="45dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="12dp"
+                android:src="@drawable/flag_en"
+                android:scaleType="fitCenter"
+                android:background="?attr/selectableItemBackground" />
+        </LinearLayout>
+
+        <!-- Форма за регистрация -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_user_profile"
+                app:tint="#FFD700"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:id="@+id/tvRegisterTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/register_title"
+                android:textColor="#FFD700"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="30dp"
+                android:shadowColor="#000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="3" /> <!-- Увери се, че тук имаш наклонена черта и скоба -->
+            <!-- Поле за ИМЕ -->
+            <EditText
+                android:id="@+id/etRegisterName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/hint_name"
+                android:background="@drawable/edit_text_rounded"
+                android:padding="15dp"
+                android:textColor="#000000"
+                android:textColorHint="#555555"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Поле за ТЕЛЕФОН -->
+            <EditText
+                android:id="@+id/etRegisterPhone"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/hint_phone"
+                android:background="@drawable/edit_text_rounded"
+                android:padding="15dp"
+                android:textColor="#000000"
+                android:textColorHint="#555555"
+                android:inputType="phone"
+                android:layout_marginBottom="25dp"/>
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="@string/btn_create_account"
+                android:backgroundTint="#FFD700"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                app:cornerRadius="15dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

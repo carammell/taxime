@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Твоята основна тема на приложението -->
+    <style name="Theme.TaxiMe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Тук стоят твоите цветове за тъмен режим -->
+    </style>
+
+    <!-- Стилът за Splash екрана (ОПРАВЕН) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#121212</item> <!-- Тъмен фон -->
+
+        <!-- ПРОМЯНАТА Е ТУК: Сменихме ic_taxi_logo с иконата по подразбиране -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+
+        <item name="postSplashScreenTheme">@style/Theme.TaxiMe</item>
+    </style>
+
+</resources>

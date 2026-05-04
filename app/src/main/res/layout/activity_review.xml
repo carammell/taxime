@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="25dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rate your Driver"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFD700"
+        android:layout_marginTop="40dp"/>
+
+    <TextView
+        android:id="@+id/tvDriverNameReview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Driver: Yordan Slavov"
+        android:textColor="#BBBBBB"
+        android:textSize="16sp"
+        android:layout_marginBottom="30dp"/>
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="1.0"
+        android:progressTint="#FFD700"
+        android:secondaryProgressTint="#444444"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/etComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Leave a comment for the driver..."
+        android:background="@drawable/edit_text_rounded"
+        android:padding="15dp"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:gravity="top"
+        android:lines="4"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnSubmitReview"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="SUBMIT REVIEW"
+        android:backgroundTint="#FFD700"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:elevation="5dp"/>
+
+</LinearLayout>

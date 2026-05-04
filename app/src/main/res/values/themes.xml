@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Твоята основна тема на приложението -->
+    <style name="Theme.TaxiMe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- ... твоите цветове тук ... -->
+    </style>
+
+    <!-- ТОВА ДОБАВИ ТУК (Стилът за Splash екрана) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item> <!-- Твоето лого -->
+        <item name="postSplashScreenTheme">@style/Theme.TaxiMe</item> <!-- Връща към основната тема след старта -->
+    </style>
+
+</resources>
